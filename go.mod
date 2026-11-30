@@ -6,7 +6,7 @@ toolchain go1.26.2
 
 require (
 	github.com/fuyufjh/splunk-hec-go v0.4.0
-	github.com/prometheus/alertmanager v0.35.0
+	github.com/prometheus/alertmanager v0.35.1
 	github.com/prometheus/common v0.74.0
 	github.com/sirupsen/logrus v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
